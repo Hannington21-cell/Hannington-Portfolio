@@ -15,6 +15,12 @@
 </p>
 
 <p align="center">
+  <a href="https://hannington-portfolio-kxzkrl7v7-hannington21-cell.vercel.app/">
+    <strong>🌐 View Live Portfolio</strong>
+  </a>
+</p>
+
+<p align="center">
   <strong>Software Engineering · Cybersecurity · Cloud & DevOps · Data Science</strong>
 </p>
 

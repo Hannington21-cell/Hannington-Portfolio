@@ -143,7 +143,6 @@ The browser brings these components together to deliver the complete portfolio e
 Hannington-Portfolio/
 │
 ├── assets/
-│   ├── icons/
 │   └── images/
 │
 ├── css/
